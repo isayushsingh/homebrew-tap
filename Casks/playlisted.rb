@@ -1,6 +1,6 @@
 cask "playlisted" do
-  version "1.11.0"
-  sha256 "bb2bd1c9438834010d76c96d1e14e5e4f203aa25575349fec649a289e0c2d5ac"
+  version "1.12.0"
+  sha256 "5078ac17aa07a558b2ae6f95f70a48e4f8284bf2cbc777d51f2a534f47e09bbb"
 
   url "https://github.com/isayushsingh/playlisted/releases/download/v#{version}/Playlisted.zip"
   name "Playlisted"
