@@ -19,9 +19,8 @@ cask "playlisted" do
 
   # Not notarized yet: without this, macOS asks you to allow it in
   # System Settings › Privacy & Security before it opens.
-  postflight do
-    system_command "/usr/bin/xattr",
-                   args: ["-dr", "com.apple.quarantine", "#{appdir}/Playlisted.app"]
+  postflight_steps do
+    run "/usr/bin/xattr", args: ["-dr", "com.apple.quarantine", "{{appdir}}/Playlisted.app"]
   end
 
   uninstall quit: "io.github.playlisted"
